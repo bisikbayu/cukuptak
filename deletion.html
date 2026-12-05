@@ -19,26 +19,47 @@
     <main>
         <div class="eyebrow">CukupTak / Data deletion</div>
         <h1>Data deletion</h1>
-        <p>Local records, optional Google Drive backups and manually exported files are separate copies. Removing one
-            does not necessarily remove the others.</p>
-        <h2>Remove local records</h2>
+        <p>CukupTak is developed by BisikBayu. Local records, optional Google Drive backups and manually exported
+            files are separate copies. Removing one does not necessarily remove the others. Follow the relevant
+            steps below to remove your data.</p>
+        <h2>1. Stop optional cloud backup and payment detection</h2>
+        <p>If connected, disconnect or sign out of your Google Account in CukupTak before clearing records to
+            avoid creating another cloud backup. Disable payment detection and, if desired, revoke CukupTak’s
+            notification access in Android settings.</p>
+        <h2>2. Remove local records</h2>
         <p>Open Android Settings → Apps → CukupTak → Storage (or Storage &amp; cache) → Clear storage. Menu names vary
-            by device. This permanently removes local app data. If necessary, disconnect cloud backup before clearing
-            storage.</p>
-        <h2>Remove Google Drive backups</h2>
-        <p>If backups are stored as hidden application data, open <a
-                href="https://drive.google.com/drive/settings">Google Drive settings</a> in a browser, select Manage
-            apps, locate CukupTak and use the option to delete hidden app data if available. If backups are stored as
-            ordinary files, locate those files, delete them and empty the relevant items from Trash. Use the method
-            corresponding to your backup configuration.</p>
-        <h2>Disconnect Google access</h2>
+            by device. This removes local financial records, preferences and the payment detection inbox, and resets
+            the app’s local setup. Clearing storage does not delete independent Google Drive backups or exported files.</p>
+        <h2>3. Remove Google Drive backups</h2>
+        <p>CukupTak stores backup snapshots as hidden application data, not ordinary visible Drive documents.
+            Previous snapshots are not automatically deleted. To remove all of them:</p>
+        <ol>
+            <li>Open <a href="https://drive.google.com/drive/settings">Google Drive settings</a> in a web browser
+                and sign in with the Google Account used for backup.</li>
+            <li>Select Manage apps and locate CukupTak.</li>
+            <li>Open the available options and select the option to delete hidden app data, if displayed.</li>
+            <li>Confirm the deletion. This removes the application’s stored backup data for that account and may
+                prevent future restoration of those snapshots.</li>
+        </ol>
+        <p>Repeat for each Google Account used for backup. If the option is unavailable, contact support for
+            guidance. BisikBayu does not have direct access to your private Drive folder and cannot delete it remotely.
+            Google may retain residual copies according to its own service and retention policies.</p>
+        <h2>4. Disconnect Google access</h2>
         <p>Visit <a href="https://myaccount.google.com/connections">Google Account connections</a>, select CukupTak and
-            remove its access. Revoking access alone does not necessarily delete stored backups.</p>
-        <h2>Remove manual exports</h2>
+            remove its access. Revoking access alone does not delete existing backup snapshots. CukupTak does not
+            create a separate developer-hosted account; you do not need to delete your Google Account.</p>
+        <h2>5. Remove manual exports</h2>
         <p>Delete exported files from the device, cloud storage or other locations where you saved them, including
-            relevant trash folders.</p>
-        <h2>Need assistance?</h2>
-        <p>Contact <a href="mailto:bisikbayu@gmail.com">bisikbayu@gmail.com</a> for assistance with data removal.</p>
+            relevant trash folders. Copies shared with other people or services must be managed separately.</p>
+        <h2>Request deletion assistance</h2>
+        <p>Email <a href="mailto:bisikbayu@gmail.com?subject=CukupTak%20data%20deletion%20request">bisikbayu@gmail.com</a>
+            with the subject “CukupTak data deletion request”. Describe which data you want removed and whether you
+            use local storage or Google Drive backup. Never send your Google password or authentication codes.</p>
+        <p>BisikBayu can guide you through removing data stored on your device or in your own Drive account and
+            address requests concerning support correspondence held by BisikBayu. Support correspondence may be
+            retained where needed to resolve requests or meet applicable obligations. No fixed deletion turnaround
+            is guaranteed.</p>
+        <p>For details about information handling and retention, see our <a href="privacy.html">Privacy policy</a>.</p>
     </main>
     <footer>
         <div class="bar"><span>© 2026 CukupTak</span><span>Independent personal finance software</span></div>

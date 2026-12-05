@@ -19,42 +19,79 @@
     <main>
         <div class="eyebrow">CukupTak / Privacy</div>
         <h1>Privacy policy</h1>
-        <p>Draft dated 5 December 2026</p>
-        <p>This policy describes how CukupTak handles information when you use its personal finance features.</p>
+        <p>Effective date: 5 December 2026</p>
+        <p>This policy explains how CukupTak, an independent personal finance application developed by BisikBayu,
+            accesses, uses, stores and transfers information. It applies to the Android application and optional
+            services described below.</p>
         <h2>Information you enter</h2>
-        <p>CukupTak processes financial records you provide, including account names and balances, transaction amounts,
-            dates, categories and notes, budgets, payroll schedules and preferences. These records support budgeting,
-            transaction history and financial calculations. They do not initiate actual bank transactions.</p>
+        <p>CukupTak processes account names and balances, income and expense records, purchase records, transfers,
+            refunds, adjustments, transaction amounts, dates, categories and notes, budgets, payroll schedules and
+            preferences. This information is used to provide financial calculations, spending analysis and personal
+            record management. CukupTak does not initiate real bank transactions or move money.</p>
         <h2>Local storage and offline access</h2>
-        <p>Financial records are stored in a local database on your device. Core financial tracking is available
-            offline. Access to your device and exported files should be protected by you.</p>
+        <p>Financial records and settings are stored on your device using a local database and application preferences.
+            Core features are available offline without mandatory registration. BisikBayu does not operate a separate
+            server for storing your financial records.</p>
         <h2>Optional Google sign-in and Drive backup</h2>
-        <p>If you choose to connect Google, Google handles authentication and authorisation. CukupTak uses the
-            authorised connection to associate backup and restoration operations with your selected Google account.
-            Backup contents may include your financial records and preferences. Google Drive stores backups according to
-            its own service terms and privacy practices. See <a href="https://policies.google.com/privacy">Google’s
-                Privacy Policy</a>. You can revoke access through your <a
-                href="https://myaccount.google.com/connections">Google Account connections</a>.</p>
-        <h2>Manual exports</h2>
-        <p>When you export records, the resulting file may contain personal financial information. You control its
-            destination and any subsequent sharing. Imported files are processed to restore or add records according to
-            the app’s functionality.</p>
-        <h2>Data use and sharing</h2>
-        <p>Financial information is used to provide the budgeting, account tracking, transaction management and backup
-            functions described above. Google receives information necessary to provide the optional authentication and
-            Drive services you authorise.</p>
+        <p>If you choose to connect a Google Account, the app requests basic account profile and email information.
+            This may include your name, email address, Google account identifier and profile picture information.
+            These details help identify the selected account and support authentication. Google handles sign-in and
+            authorisation; CukupTak does not request or store your Google password.</p>
+        <p>With your authorisation, CukupTak uses the Google Drive application-data scope
+            (<code>https://www.googleapis.com/auth/drive.appdata</code>) to create, retrieve and restore backup
+            snapshots in the private application-data folder of your selected Google Drive account. It does not
+            request access to your ordinary Drive documents. Backups can include financial records, transaction
+            notes, custom labels, budget information and supported preferences. Backup operations may run
+            automatically while cloud backup is enabled.</p>
+        <p>Google processes information necessary to provide authentication and storage services under its own
+            terms and <a href="https://policies.google.com/privacy">Privacy Policy</a>. You can manage or revoke
+            authorisation through <a href="https://myaccount.google.com/connections">Google Account connections</a>.
+            Disconnecting does not by itself delete existing backups.</p>
+        <h2>Optional payment notification access</h2>
+        <p>CukupTak offers optional payment detection to help users record expenses. Android notification access
+            permits the notification listener to receive notifications from other apps. CukupTak filters notifications
+            to the sources you select when payment detection is enabled, and reads their title and message text
+            to identify potential payment amounts.</p>
+        <p>Notification processing occurs on your device. Detected payment entries can retain the source app,
+            amount, date and duplicate-detection identifiers locally. Raw notification text is not stored by the
+            payment inbox or uploaded to Google Drive. Pending detection entries are not included in financial
+            backups. If you confirm an entry as a financial transaction, that transaction may be included in your
+            optional backup like any other recorded transaction.</p>
+        <p>You can disable payment detection in CukupTak or revoke notification access in Android settings at any
+            time. Core budgeting and manual transaction entry do not require notification access.</p>
+        <h2>Manual exports and imports</h2>
+        <p>Exported files may contain personal financial information. You choose where to save or share them.
+            Imported files are processed to restore or add records according to the app’s functionality. Copies
+            exported outside CukupTak remain under your control.</p>
+        <h2>Data use, sharing and third-party services</h2>
+        <p>Information is used for app functionality, including financial tracking, account identification, payment
+            detection and optional backup and restoration. Google receives information needed for the services
+            you authorise. BisikBayu does not sell financial records or use them for advertising. The application
+            does not include a dedicated advertising or analytics service. Google services may process information
+            independently as described in their privacy policies.</p>
+        <p>If you contact support, we receive your email address and the information you voluntarily provide to
+            respond to your request. Do not send passwords, authentication codes or unnecessary financial records.</p>
         <h2>Retention and deletion</h2>
-        <p>Local records remain on your device until removed or app storage is cleared. Drive backups and manually
-            exported copies may remain independently of local records. See <a href="deletion.html">data deletion
-                instructions</a> for managing each copy.</p>
+        <p>Local records remain until you remove them or clear application storage. Cloud backup snapshots are
+            retained in your Google Drive application-data folder and are not automatically pruned by CukupTak.
+            Clearing local records, signing out or uninstalling does not necessarily delete those snapshots or
+            manually exported copies. See our <a href="deletion.html">data deletion instructions</a> for how to
+            remove each copy and request assistance. Support correspondence is retained as needed to resolve
+            requests and meet applicable obligations; there is no fixed retention period stated for that correspondence.</p>
         <h2>Security</h2>
-        <p>Protect your device, Google account and exported files. No storage or transmission method can guarantee
-            absolute security.</p>
+        <p>Connections to the Google Drive API use HTTPS to protect information during transmission. The app’s
+            compatible backup format may use an application-wide encryption key or unencrypted JSON; it is not
+            end-to-end encryption or a user-controlled encryption system. Protect your device, Google Account
+            and exported files. No storage or transmission method guarantees absolute security.</p>
+        <h2>Children’s privacy</h2>
+        <p>CukupTak is a general personal finance tool and is not specifically designed for children. If you believe
+            a child has provided personal information through support, contact BisikBayu for assistance.</p>
         <h2>Changes to this policy</h2>
         <p>This policy will be updated when relevant data handling practices change. The current version will be
-            available on this page.</p>
+            available on this page with its effective date.</p>
         <h2>Contact</h2>
-        <p>For privacy questions, contact <a href="mailto:bisikbayu@gmail.com">bisikbayu@gmail.com</a>.</p>
+        <p>For privacy questions or data deletion assistance, contact BisikBayu at
+            <a href="mailto:bisikbayu@gmail.com">bisikbayu@gmail.com</a>.</p>
     </main>
     <footer>
         <div class="bar"><span>© 2026 CukupTak</span><span>Independent personal finance software</span></div>
